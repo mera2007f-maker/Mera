@@ -1,1 +1,6 @@
 https://github.com/username/flippa-clone-ai.git).
+# مجلد Node.js
+node_modules
+
+# متغيرات البيئة الحساسة
+.env
